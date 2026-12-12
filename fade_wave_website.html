@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fade Wave creates modern websites for barbershops and local businesses in Brooklyn.">
+  <title>Fade Wave | Websites That Bring Business Into Focus</title>
+  <style>
+    :root{--bg:#090909;--panel:#141414;--gold:#d6ad55;--cream:#f4efe4;--muted:#aaa49a}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--cream);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#090909eF;border-bottom:1px solid #ffffff16;backdrop-filter:blur(12px)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:900;letter-spacing:3px;font-size:1.15rem}.brand span{color:var(--gold)}
+    .navlinks{display:flex;gap:28px;color:#d2ccc0;font-size:.92rem}
+    .navlinks a:hover{color:var(--gold)}
+    .btn{display:inline-block;padding:13px 21px;border-radius:4px;background:var(--gold);color:#111;font-weight:800;letter-spacing:.3px;border:1px solid var(--gold);transition:.2s}
+    .btn:hover{background:#efca78;transform:translateY(-2px)}
+    .btn.outline{background:transparent;color:var(--gold)}
+    .hero{min-height:650px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:45px;padding:85px 0}
+    .eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:.75rem;font-weight:800}
+    h1{font-size:clamp(3rem,7vw,5.8rem);line-height:.98;letter-spacing:-3px;margin:18px 0}
+    h1 em{font-style:normal;color:var(--gold)}
+    .lead{color:var(--muted);font-size:1.12rem;max-width:560px;margin:25px 0 30px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap}
+    .visual{min-height:420px;border:1px solid #d6ad5540;border-radius:10px;background:radial-gradient(circle at 70% 25%,#5b431d 0,#211a10 23%,#111 58%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+    .visual:before,.visual:after{content:"";position:absolute;border:1px solid #d6ad5570;border-radius:50%;width:390px;height:390px;transform:rotate(-28deg) scaleX(.58)}
+    .visual:after{width:300px;height:300px;transform:rotate(28deg) scaleX(.58)}
+    .wave{font-size:clamp(5rem,12vw,9rem);font-weight:900;letter-spacing:-12px;color:var(--gold);z-index:1;text-shadow:0 10px 50px #d6ad5550}
+    .visual small{position:absolute;bottom:28px;letter-spacing:4px;color:#d9c79f;font-size:.7rem}
+    section{padding:85px 0;border-top:1px solid #ffffff12}
+    .section-head{max-width:650px;margin-bottom:38px}
+    h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.1;margin:12px 0}
+    .muted{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--panel);padding:27px;border:1px solid #ffffff13;border-radius:7px}
+    .number{color:var(--gold);font-weight:900;letter-spacing:2px}
+    .card h3{margin:12px 0 8px;font-size:1.2rem}.card p{color:var(--muted);margin:0}
+    .showcase{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .mock{background:#eee8dc;color:#171717;border-radius:8px;overflow:hidden;min-height:275px;padding:25px;display:flex;flex-direction:column;justify-content:space-between}
+    .mock.dark{background:linear-gradient(140deg,#161616,#342817);color:#f7f0e3}
+    .mock .mockbrand{font-weight:900;letter-spacing:2px}.mock h3{font-size:2rem;line-height:1.05;margin:20px 0}
+    .mock .tag{font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:#9b762f}
+    .mock.dark .tag{color:var(--gold)}
+    .mock .mockfoot{font-size:.75rem;opacity:.7;border-top:1px solid currentColor;padding-top:12px}
+    .note{font-size:.8rem;color:var(--muted);margin-top:14px}
+    .cta{background:linear-gradient(120deg,#1a1711,#0d0d0d);border:1px solid #d6ad5545;border-radius:9px;padding:48px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .cta h2{max-width:650px}
+    footer{padding:32px 0;color:var(--muted);font-size:.85rem;border-top:1px solid #ffffff12}
+    footer .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding:65px 0}.visual{min-height:290px}.cards,.showcase{grid-template-columns:1fr}.cta{padding:30px;display:block}.cta .btn{margin-top:15px}h1{letter-spacing:-2px}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">FADE <span>WAVE</span></a>
+    <div class="navlinks"><a href="#services">Services</a><a href="#work">Our Work</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+    <a class="btn" href="#contact">LET'S TALK</a>
+  </nav>
+</header>
+<main id="home">
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow">Brooklyn website design</div>
+      <h1>MAKE YOUR<br>BUSINESS<br><em>STAND OUT.</em></h1>
+      <p class="lead">Modern, professional websites for barbershops and local businesses. Give your customers a better way to discover you, explore your services, and get in touch.</p>
+      <div class="actions"><a class="btn" href="#contact">BUILD MY WEBSITE</a><a class="btn outline" href="#work">SEE THE STYLE</a></div>
+    </div>
+    <div class="visual" aria-label="Fade Wave gold wave-inspired brand graphic"><div class="wave">FW</div><small>DESIGNED TO MAKE AN IMPACT</small></div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">What we do</div><h2>A stronger online presence starts here.</h2><p class="muted">Your website should make it easy for people to understand what you offer and how to reach you.</p></div>
+      <div class="cards">
+        <article class="card"><div class="number">01 / DESIGN</div><h3>Custom Website Design</h3><p>A clean, mobile-friendly website that reflects your shop's style and personality.</p></article>
+        <article class="card"><div class="number">02 / DETAILS</div><h3>Services & Information</h3><p>Showcase your services, business hours, location, photos, and contact details.</p></article>
+        <article class="card"><div class="number">03 / LAUNCH</div><h3>Launch Support</h3><p>Help getting your website ready to publish, with clear communication at every step.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">A sample direction</div><h2>Picture your shop online.</h2><p class="muted">These are concept previews showing the kind of look Fade Wave can create. They are not client projects.</p></div>
+      <div class="showcase">
+        <div class="mock dark"><div class="mockbrand">THE CORNER <span style="color:#d6ad55">BARBER</span></div><div><div class="tag">Brooklyn • Barber Studio</div><h3>YOUR STYLE.<br>YOUR STANDARD.</h3><strong style="color:#d6ad55">BOOK YOUR NEXT CUT →</strong></div><div class="mockfoot">SAMPLE WEBSITE CONCEPT</div></div>
+        <div class="mock"><div class="mockbrand">GOLD LINE BARBERS</div><div><div class="tag">Classic cuts. Modern feel.</div><h3>LOOK GOOD.<br>FEEL READY.</h3><strong>EXPLORE SERVICES →</strong></div><div class="mockfoot">SAMPLE WEBSITE CONCEPT</div></div>
+      </div>
+      <p class="note">Sample shop names and designs are fictional examples for demonstration only.</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">About Fade Wave</div><h2>Local businesses deserve a great first impression.</h2><p class="muted">Fade Wave is a Brooklyn-focused website design project built to help neighborhood businesses create a clear, professional presence online. We believe good design should be useful, easy to navigate, and made for phones first.</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta"><div><div class="eyebrow">Ready when you are</div><h2>Let's put your business on the map.</h2><p class="muted">Tell us a little about your shop and what you'd like your website to do.</p></div><a class="btn" href="mailto:YOUR-EMAIL@example.com?subject=Fade%20Wave%20Website%20Inquiry">CONTACT FADE WAVE</a></div>
+      <p class="note">Before publishing: replace the sample email address with a business email you control. Confirm all service details and pricing with each customer.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span class="brand">FADE <span>WAVE</span></span><span>Brooklyn, New York · Website Design</span><span>© 2026 Fade Wave</span></div></footer>
+</body>
+</html>
