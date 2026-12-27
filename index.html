@@ -46,6 +46,11 @@
     .step p{color:var(--muted);margin:0}
     .step-mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:900;margin-bottom:18px}
     @media(max-width:760px){.steps{grid-template-columns:1fr}}
+
+    .faq-list{display:grid;gap:12px;max-width:850px}
+    .faq-item{background:var(--panel);border:1px solid #ffffff18;border-radius:7px;padding:22px 24px}
+    .faq-item h3{margin:0 0 8px;color:var(--cream);font-size:1.08rem}
+    .faq-item p{margin:0;color:var(--muted)}
     .showcase{display:grid;grid-template-columns:1fr 1fr;gap:22px}
     .mock{background:#eee8dc;color:#171717;border-radius:8px;overflow:hidden;min-height:275px;padding:25px;display:flex;flex-direction:column;justify-content:space-between}
     .mock.dark{background:linear-gradient(140deg,#161616,#342817);color:#f7f0e3}
@@ -65,7 +70,7 @@
 <header>
   <nav class="wrap">
     <a class="brand" href="#home">FADE <span>WAVE</span></a>
-    <div class="navlinks"><a href="#services">Services</a><a href="#process">How It Works</a><a href="#work">Our Work</a><a href="#barbers">Barbers</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+    <div class="navlinks"><a href="#services">Services</a><a href="#process">How It Works</a><a href="#work">Our Work</a><a href="#faq">FAQ</a><a href="#barbers">Barbers</a><a href="#about">About</a><a href="#contact">Contact</a></div>
     <a class="btn" href="#contact">LET'S TALK</a>
   </nav>
 </header>
@@ -125,6 +130,19 @@
         <article class="card"><div class="photo-placeholder">SHOP PHOTO<br>COMING SOON</div><div class="number">SHEEPSHEAD BAY</div><h3>Sergio's Bay Cuts</h3><p>1717 Sheepshead Bay Road, Brooklyn, NY 11235</p><p style="margin-top:12px"><a class="btn outline" href="tel:7189754404">CALL 718-975-4404</a></p><p style="margin-top:10px"><a href="https://sergiosbaycuts.blismo.com/" target="_blank" rel="noopener">VISIT WEBSITE ↗</a></p><p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&query=Sergios+Bay+Cuts+1717+Sheepshead+Bay+Road+Brooklyn+NY+11235" target="_blank" rel="noopener">VIEW MAP & DETAILS ↗</a></p></article>
       </div>
       <p class="note">Photos are from public business listings and are used as listing previews, not as endorsements. Fade Wave is not affiliated with these businesses. Shop owners can contact us to provide or approve their preferred photos.</p>
+    </div>
+  </section>
+
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Good to know</div><h2>Questions barbers might have.</h2><p class="muted">A few basics about what a Fade Wave website can include.</p></div>
+      <div class="faq-list">
+        <article class="faq-item"><h3>Will my website work on phones?</h3><p>Yes. The goal is a responsive layout that is easy to read and navigate on phones, tablets, and computers.</p></article>
+        <article class="faq-item"><h3>What information can I show?</h3><p>Your services, business hours, location, photos, contact details, and links to your existing booking page can all be included.</p></article>
+        <article class="faq-item"><h3>Can customers book appointments?</h3><p>A website can link customers to a booking service you already use. Any booking system or account setup should be agreed on with the shop owner.</p></article>
+        <article class="faq-item"><h3>What do I need to get started?</h3><p>Usually, your shop name, preferred contact details, hours, service list, location, and photos you have permission to use.</p></article>
+      </div>
     </div>
   </section>
 
