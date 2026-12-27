@@ -47,6 +47,17 @@
     .step-mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:900;margin-bottom:18px}
     @media(max-width:760px){.steps{grid-template-columns:1fr}}
 
+
+    .packages{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .package{background:var(--panel);border:1px solid #ffffff1c;border-radius:8px;padding:28px;display:flex;flex-direction:column;align-items:flex-start}
+    .package.featured{border-color:#d6ad55;box-shadow:0 0 28px #d6ad5515}
+    .package .kind{font-size:.75rem;color:var(--gold);font-weight:900;letter-spacing:2px}
+    .package h3{font-size:1.45rem;margin:10px 0}
+    .package p{color:var(--muted);margin:0 0 18px}
+    .package ul{color:#d8d1c4;padding-left:19px;margin:0 0 24px}
+    .package li{margin:8px 0}
+    .package .btn{margin-top:auto}
+    @media(max-width:760px){.packages{grid-template-columns:1fr}}
     .faq-list{display:grid;gap:12px;max-width:850px}
     .faq-item{background:var(--panel);border:1px solid #ffffff18;border-radius:7px;padding:22px 24px}
     .faq-item h3{margin:0 0 8px;color:var(--cream);font-size:1.08rem}
@@ -70,7 +81,7 @@
 <header>
   <nav class="wrap">
     <a class="brand" href="#home">FADE <span>WAVE</span></a>
-    <div class="navlinks"><a href="#services">Services</a><a href="#process">How It Works</a><a href="#work">Our Work</a><a href="#faq">FAQ</a><a href="#barbers">Barbers</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+    <div class="navlinks"><a href="#services">Services</a><a href="#process">How It Works</a><a href="#work">Our Work</a><a href="#packages">Packages</a><a href="#faq">FAQ</a><a href="#barbers">Barbers</a><a href="#about">About</a><a href="#contact">Contact</a></div>
     <a class="btn" href="#contact">LET'S TALK</a>
   </nav>
 </header>
@@ -133,6 +144,19 @@
     </div>
   </section>
 
+
+
+  <section id="packages">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Ways we can work together</div><h2>Choose the right starting point.</h2><p class="muted">Every shop is different. These are sample service packages, not fixed prices or final offers. We'll confirm the scope and quote before any work begins.</p></div>
+      <div class="packages">
+        <article class="package"><div class="kind">01 / ESSENTIAL</div><h3>Starter Website</h3><p>A simple online home for a neighborhood shop.</p><ul><li>Mobile-friendly one-page site</li><li>Shop details and opening hours</li><li>Services and contact links</li><li>Map and directions link</li></ul><a class="btn outline" href="#contact">ASK ABOUT STARTER</a></article>
+        <article class="package featured"><div class="kind">02 / MOST FLEXIBLE</div><h3>Shop Website</h3><p>More room to show customers what makes the shop special.</p><ul><li>Multiple website sections</li><li>Services and photo gallery</li><li>Location, hours, and contact</li><li>Link to an existing booking page</li></ul><a class="btn" href="#contact">ASK ABOUT SHOP SITE</a></article>
+        <article class="package"><div class="kind">03 / CUSTOM</div><h3>Custom Build</h3><p>A tailored site for shops with more specific needs.</p><ul><li>Custom page layout</li><li>Extra pages or features</li><li>Content and design planning</li><li>Launch preparation and review</li></ul><a class="btn outline" href="#contact">ASK ABOUT CUSTOM</a></article>
+      </div>
+      <p class="note">No prices are listed yet. Final pricing, timeline, hosting, domain costs, and ongoing support must be agreed in writing before a project starts.</p>
+    </div>
+  </section>
 
   <section id="faq">
     <div class="wrap">
