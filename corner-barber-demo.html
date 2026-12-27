@@ -14,26 +14,34 @@ section{padding:75px 0;border-top:1px solid #ffffff16}h2{font-size:clamp(2rem,4v
 @media(max-width:720px){.links{display:none}.hero{grid-template-columns:1fr;padding:55px 0}.hero-art{min-height:270px}.grid,.hours{grid-template-columns:1fr}.banner{display:block}.banner .btn{margin-top:12px}}
 
   
-    /* Fade Wave clean white and blue refresh */
-    :root{--bg:#ffffff;--panel:#f5f8fc;--red:#2563eb;--cream:#172033;--muted:#5f6b7c}
-    body{background:#fff;color:#172033}
-    header{background:rgba(255,255,255,.94);border-bottom:1px solid #e5eaf2}
-    .navlinks{color:#334155}
-    .brand span,.eyebrow,h1 em,h1 span,.number,.step-mark,.package .kind,.price,.wave,.hero-art strong{color:#2563eb;background:none;-webkit-text-fill-color:#2563eb}
-    .btn{background:#2563eb;border:1px solid #2563eb;color:#fff}
-    .btn:hover{background:#1d4ed8;border-color:#1d4ed8;filter:none}
-    .btn.outline{background:transparent;color:#2563eb;border:1px solid #2563eb;background-image:none}
-    .navlinks a:hover,.links a:hover{color:#2563eb;background:none}
-    .visual,.hero-art{border:1px solid #dbeafe;background:radial-gradient(circle at 70% 25%,#dbeafe 0,#eff6ff 30%,#f8fbff 68%)}
-    .visual:before,.visual:after,.hero-art:before,.hero-art:after{border-color:#93c5fd}
-    .card,.step,.package,.faq-item{background:#fff;border:1px solid #e2e8f0;border-top:2px solid #bfdbfe;border-image:none;box-shadow:0 8px 24px rgba(15,23,42,.045)}
-    .package.featured{border:1px solid #2563eb;box-shadow:0 10px 28px rgba(37,99,235,.10)}
-    .cta,.banner{border:1px solid #dbeafe;background:linear-gradient(120deg,#eff6ff,#fff)}
-    .mock{box-shadow:0 8px 24px rgba(15,23,42,.06)}
-    .mock.dark{background:linear-gradient(140deg,#172033,#263b5b);color:#f7faff}
-    .mock .tag{color:#2563eb;background:none;-webkit-text-fill-color:#2563eb}
-    footer{border-top:1px solid #e5eaf2;color:#64748b}
-    section{border-top:1px solid #edf1f6}
+    /* Fade Wave friendly, playful white-and-blue style */
+    :root{--bg:#fff;--panel:#f3f8ff;--red:#3185f5;--cream:#20304a;--muted:#61718a}
+    body{background:#fff;color:#20304a;font-family:"Trebuchet MS",Arial,Helvetica,sans-serif}
+    header{background:rgba(255,255,255,.96);border-bottom:2px solid #e6f1ff}
+    .brand{letter-spacing:2px}
+    .brand span,.eyebrow,h1 em,h1 span,.number,.step-mark,.package .kind,.price,.wave,.hero-art strong{color:#3185f5;background:none;-webkit-text-fill-color:#3185f5}
+    .eyebrow{letter-spacing:2px}
+    h1{letter-spacing:-2px}
+    .btn{background:#3185f5;border:2px solid #3185f5;color:#fff;border-radius:999px;box-shadow:0 5px 0 #d5e8ff}
+    .btn:hover{background:#1768d4;border-color:#1768d4;transform:translateY(-2px)}
+    .btn.outline{background:#fff;color:#2878df;border:2px solid #9cc8ff;box-shadow:none}
+    .navlinks a:hover,.links a:hover{color:#2878df}
+    .visual,.hero-art{border:2px solid #cfe5ff;border-radius:28px;background:radial-gradient(circle at 20% 20%,#d9edff 0,transparent 35%),radial-gradient(circle at 85% 80%,#e4e0ff 0,transparent 35%),#f5faff}
+    .visual:before,.visual:after,.hero-art:before,.hero-art:after{border-color:#9bcaff}
+    .wave,.hero-art strong{font-weight:900;text-shadow:0 5px 0 #d9eaff}
+    .card,.step,.package,.faq-item{background:#f7fbff;border:2px solid #e1efff;border-radius:18px;border-image:none;box-shadow:0 7px 0 #edf5ff}
+    .package.featured{border:2px solid #80baff;box-shadow:0 7px 0 #dceeff}
+    .step-mark{border:2px solid #9bcaff;background:#eaf4ff;border-radius:15px}
+    .cta,.banner{border:2px solid #d5e8ff;border-radius:24px;background:linear-gradient(120deg,#edf6ff,#f8f7ff)}
+    .mock{border-radius:18px}
+    .mock.dark{background:linear-gradient(140deg,#dceeff,#e9e5ff);color:#20304a}
+    .mock.dark .tag{color:#2878df}
+    .mock .mockfoot{border-color:#a9c8ed}
+    .shop-photo,.photo-placeholder{border-radius:14px;border:2px solid #d5e8ff}
+    footer{border-top:2px solid #e6f1ff;color:#61718a}
+    section{border-top:1px solid #edf4fc}
+    .faq-item h3,.card h3,.step h3,.package h3{color:#20304a}
+    @media(max-width:760px){.visual,.hero-art{border-radius:22px}}
 
   </style>
 </head>
