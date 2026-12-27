@@ -38,6 +38,14 @@
     .number{color:var(--gold);font-weight:900;letter-spacing:2px}
     .card h3{margin:12px 0 8px;font-size:1.2rem}.card p{color:var(--muted);margin:0}
     .shop-photo{width:100%;height:185px;object-fit:cover;display:block;border-radius:5px;margin:0 0 18px;border:1px solid #d6ad5540}.photo-placeholder{height:185px;border-radius:5px;margin:0 0 18px;border:1px solid #d6ad5540;background:linear-gradient(135deg,#241c10,#090909 65%);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:.75rem;font-weight:800;letter-spacing:2px;text-align:center;padding:20px}
+
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}
+    .step{background:linear-gradient(145deg,#17140f,#111);border:1px solid #d6ad5540;border-radius:7px;padding:26px}
+    .step .number{font-size:.78rem}
+    .step h3{font-size:1.2rem;margin:12px 0 8px}
+    .step p{color:var(--muted);margin:0}
+    .step-mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:900;margin-bottom:18px}
+    @media(max-width:760px){.steps{grid-template-columns:1fr}}
     .showcase{display:grid;grid-template-columns:1fr 1fr;gap:22px}
     .mock{background:#eee8dc;color:#171717;border-radius:8px;overflow:hidden;min-height:275px;padding:25px;display:flex;flex-direction:column;justify-content:space-between}
     .mock.dark{background:linear-gradient(140deg,#161616,#342817);color:#f7f0e3}
@@ -57,7 +65,7 @@
 <header>
   <nav class="wrap">
     <a class="brand" href="#home">FADE <span>WAVE</span></a>
-    <div class="navlinks"><a href="#services">Services</a><a href="#work">Our Work</a><a href="#barbers">Barbers</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+    <div class="navlinks"><a href="#services">Services</a><a href="#process">How It Works</a><a href="#work">Our Work</a><a href="#barbers">Barbers</a><a href="#about">About</a><a href="#contact">Contact</a></div>
     <a class="btn" href="#contact">LET'S TALK</a>
   </nav>
 </header>
@@ -79,6 +87,18 @@
         <article class="card"><div class="number">01 / DESIGN</div><h3>Custom Website Design</h3><p>A clean, mobile-friendly website that reflects your shop's style and personality.</p></article>
         <article class="card"><div class="number">02 / DETAILS</div><h3>Services & Information</h3><p>Showcase your services, business hours, location, photos, and contact details.</p></article>
         <article class="card"><div class="number">03 / LAUNCH</div><h3>Launch Support</h3><p>Help getting your website ready to publish, with clear communication at every step.</p></article>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head"><div class="eyebrow">Simple process</div><h2>From idea to online.</h2><p class="muted">A clear, straightforward way to get your shop ready for the web.</p></div>
+      <div class="steps">
+        <article class="step"><div class="step-mark">01</div><div class="number">START WITH A CONVERSATION</div><h3>Tell us about your shop.</h3><p>Share your services, style, location, and what you want customers to find first.</p></article>
+        <article class="step"><div class="step-mark">02</div><div class="number">DESIGN YOUR SITE</div><h3>Build your online look.</h3><p>We shape a clean, phone-friendly website around your business and its personality.</p></article>
+        <article class="step"><div class="step-mark">03</div><div class="number">REVIEW & PREPARE</div><h3>Check every detail.</h3><p>Review the wording, photos, contact details, and links before the site goes live.</p></article>
       </div>
     </div>
   </section>
