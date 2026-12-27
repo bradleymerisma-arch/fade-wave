@@ -75,22 +75,21 @@
     footer{padding:32px 0;color:var(--muted);font-size:.85rem;border-top:1px solid #ffffff12}
     footer .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     @media(max-width:760px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding:65px 0}.visual{min-height:290px}.cards,.showcase{grid-template-columns:1fr}.cta{padding:30px;display:block}.cta .btn{margin-top:15px}h1{letter-spacing:-2px}}
+
   
-    /* Fade Wave rainbow refresh */
-    :root{--rainbow:linear-gradient(110deg,#ff3b30 0%,#ff8c24 17%,#ffe23b 34%,#39d353 51%,#24c8e8 68%,#4776ff 83%,#c64dff 100%)}
-    .brand span,.eyebrow,h1 em,h1 span,.number,.step-mark,.package .kind,.price,.wave,.hero-art strong{
-      background:var(--rainbow);-webkit-background-clip:text;background-clip:text;color:transparent
-    }
-    .btn{background:var(--rainbow);border:0;color:#101010}
-    .btn:hover{filter:brightness(1.12);background:var(--rainbow)}
-    .btn.outline{background:transparent;color:#f5f5f5;border:2px solid transparent;background-image:linear-gradient(#090909,#090909),var(--rainbow);background-origin:border-box;background-clip:padding-box,border-box}
-    .navlinks a:hover,.links a:hover{background:var(--rainbow);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .visual,.hero-art{border-color:#a65cff;background-image:radial-gradient(circle at 15% 20%,#4a183b 0,transparent 32%),radial-gradient(circle at 85% 75%,#142d58 0,transparent 36%),linear-gradient(135deg,#171017,#090909 65%)}
-    .visual:before,.visual:after,.hero-art:before,.hero-art:after{border-color:#a65cff88}
-    .card,.step,.package,.faq-item{border-top:2px solid transparent;border-image:var(--rainbow) 1}
-    .package.featured{border-image:var(--rainbow) 1;box-shadow:0 0 28px #a65cff25}
-    .cta,.banner{border-color:#a65cff;background:linear-gradient(120deg,#211329,#101018)}
-    .mock .tag{background:var(--rainbow);-webkit-background-clip:text;background-clip:text;color:transparent}
+    /* Fade Wave professional black & gold finish */
+    :root{--red:#c6a15b;--cream:#f4f1e9;--muted:#aaa69c}
+    .brand span,.eyebrow,h1 em,h1 span,.number,.step-mark,.package .kind,.price,.wave,.hero-art strong{color:#c6a15b;background:none;-webkit-text-fill-color:#c6a15b}
+    .btn{background:#c6a15b;border:1px solid #c6a15b;color:#111}
+    .btn:hover{background:#dfbf7b;border-color:#dfbf7b;filter:none}
+    .btn.outline{background:transparent;color:#d8b76f;border:1px solid #c6a15b;background-image:none}
+    .navlinks a:hover,.links a:hover{color:#dfbf7b;background:none}
+    .visual,.hero-art{border-color:#c6a15566;background:radial-gradient(circle at 70% 25%,#49391f 0,#211b12 25%,#101010 62%)}
+    .visual:before,.visual:after,.hero-art:before,.hero-art:after{border-color:#c6a15566}
+    .card,.step,.package,.faq-item{border-top:1px solid #c6a15566;border-image:none}
+    .package.featured{border:1px solid #c6a15b;box-shadow:0 0 28px #c6a15b18}
+    .cta,.banner{border-color:#c6a15566;background:linear-gradient(120deg,#211b12,#101010)}
+    .mock .tag{color:#c6a15b;background:none;-webkit-text-fill-color:#c6a15b}
 
   </style>
 </head>
