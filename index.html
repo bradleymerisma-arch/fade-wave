@@ -6,52 +6,52 @@
   <meta name="description" content="Fade Wave creates modern websites for barbershops and local businesses in Brooklyn.">
   <title>Fade Wave | Websites That Bring Business Into Focus</title>
   <style>
-    :root{--bg:#090909;--panel:#141414;--gold:#d6ad55;--cream:#f4efe4;--muted:#aaa49a}
+    :root{--bg:#090909;--panel:#141414;--red:#e53935;--cream:#f4efe4;--muted:#aaa49a}
     *{box-sizing:border-box} html{scroll-behavior:smooth}
     body{margin:0;background:var(--bg);color:var(--cream);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
     a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
     header{position:sticky;top:0;z-index:5;background:#090909eF;border-bottom:1px solid #ffffff16;backdrop-filter:blur(12px)}
     nav{height:76px;display:flex;align-items:center;justify-content:space-between}
-    .brand{font-weight:900;letter-spacing:3px;font-size:1.15rem}.brand span{color:var(--gold)}
+    .brand{font-weight:900;letter-spacing:3px;font-size:1.15rem}.brand span{color:var(--red)}
     .navlinks{display:flex;gap:28px;color:#d2ccc0;font-size:.92rem}
-    .navlinks a:hover{color:var(--gold)}
-    .btn{display:inline-block;padding:13px 21px;border-radius:4px;background:var(--gold);color:#111;font-weight:800;letter-spacing:.3px;border:1px solid var(--gold);transition:.2s}
-    .btn:hover{background:#efca78;transform:translateY(-2px)}
-    .btn.outline{background:transparent;color:var(--gold)}
+    .navlinks a:hover{color:var(--red)}
+    .btn{display:inline-block;padding:13px 21px;border-radius:4px;background:var(--red);color:#111;font-weight:800;letter-spacing:.3px;border:1px solid var(--red);transition:.2s}
+    .btn:hover{background:#ff6b66;transform:translateY(-2px)}
+    .btn.outline{background:transparent;color:var(--red)}
     .hero{min-height:650px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:45px;padding:85px 0}
-    .eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:.75rem;font-weight:800}
+    .eyebrow{color:var(--red);text-transform:uppercase;letter-spacing:3px;font-size:.75rem;font-weight:800}
     h1{font-size:clamp(3rem,7vw,5.8rem);line-height:.98;letter-spacing:-3px;margin:18px 0}
-    h1 em{font-style:normal;color:var(--gold)}
+    h1 em{font-style:normal;color:var(--red)}
     .lead{color:var(--muted);font-size:1.12rem;max-width:560px;margin:25px 0 30px}
     .actions{display:flex;gap:14px;flex-wrap:wrap}
-    .visual{min-height:420px;border:1px solid #d6ad5540;border-radius:10px;background:radial-gradient(circle at 70% 25%,#5b431d 0,#211a10 23%,#111 58%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
-    .visual:before,.visual:after{content:"";position:absolute;border:1px solid #d6ad5570;border-radius:50%;width:390px;height:390px;transform:rotate(-28deg) scaleX(.58)}
+    .visual{min-height:420px;border:1px solid #e5393540;border-radius:10px;background:radial-gradient(circle at 70% 25%,#5b1717 0,#211010 23%,#111 58%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+    .visual:before,.visual:after{content:"";position:absolute;border:1px solid #e5393570;border-radius:50%;width:390px;height:390px;transform:rotate(-28deg) scaleX(.58)}
     .visual:after{width:300px;height:300px;transform:rotate(28deg) scaleX(.58)}
-    .wave{font-size:clamp(5rem,12vw,9rem);font-weight:900;letter-spacing:-12px;color:var(--gold);z-index:1;text-shadow:0 10px 50px #d6ad5550}
-    .visual small{position:absolute;bottom:28px;letter-spacing:4px;color:#d9c79f;font-size:.7rem}
+    .wave{font-size:clamp(5rem,12vw,9rem);font-weight:900;letter-spacing:-12px;color:var(--red);z-index:1;text-shadow:0 10px 50px #e5393550}
+    .visual small{position:absolute;bottom:28px;letter-spacing:4px;color:#e6aaa6;font-size:.7rem}
     section{padding:85px 0;border-top:1px solid #ffffff12}
     .section-head{max-width:650px;margin-bottom:38px}
     h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.1;margin:12px 0}
     .muted{color:var(--muted)}
     .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
     .card{background:var(--panel);padding:27px;border:1px solid #ffffff13;border-radius:7px}
-    .number{color:var(--gold);font-weight:900;letter-spacing:2px}
+    .number{color:var(--red);font-weight:900;letter-spacing:2px}
     .card h3{margin:12px 0 8px;font-size:1.2rem}.card p{color:var(--muted);margin:0}
-    .shop-photo{width:100%;height:185px;object-fit:cover;display:block;border-radius:5px;margin:0 0 18px;border:1px solid #d6ad5540}.photo-placeholder{height:185px;border-radius:5px;margin:0 0 18px;border:1px solid #d6ad5540;background:linear-gradient(135deg,#241c10,#090909 65%);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:.75rem;font-weight:800;letter-spacing:2px;text-align:center;padding:20px}
+    .shop-photo{width:100%;height:185px;object-fit:cover;display:block;border-radius:5px;margin:0 0 18px;border:1px solid #e5393540}.photo-placeholder{height:185px;border-radius:5px;margin:0 0 18px;border:1px solid #e5393540;background:linear-gradient(135deg,#241010,#090909 65%);display:flex;align-items:center;justify-content:center;color:var(--red);font-size:.75rem;font-weight:800;letter-spacing:2px;text-align:center;padding:20px}
 
     .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}
-    .step{background:linear-gradient(145deg,#17140f,#111);border:1px solid #d6ad5540;border-radius:7px;padding:26px}
+    .step{background:linear-gradient(145deg,#171010,#111);border:1px solid #e5393540;border-radius:7px;padding:26px}
     .step .number{font-size:.78rem}
     .step h3{font-size:1.2rem;margin:12px 0 8px}
     .step p{color:var(--muted);margin:0}
-    .step-mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:900;margin-bottom:18px}
+    .step-mark{width:42px;height:42px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;color:var(--red);font-weight:900;margin-bottom:18px}
     @media(max-width:760px){.steps{grid-template-columns:1fr}}
 
 
     .packages{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
     .package{background:var(--panel);border:1px solid #ffffff1c;border-radius:8px;padding:28px;display:flex;flex-direction:column;align-items:flex-start}
-    .package.featured{border-color:#d6ad55;box-shadow:0 0 28px #d6ad5515}
-    .package .kind{font-size:.75rem;color:var(--gold);font-weight:900;letter-spacing:2px}
+    .package.featured{border-color:#e53935;box-shadow:0 0 28px #e5393515}
+    .package .kind{font-size:.75rem;color:var(--red);font-weight:900;letter-spacing:2px}
     .package h3{font-size:1.45rem;margin:10px 0}
     .package p{color:var(--muted);margin:0 0 18px}
     .package ul{color:#d8d1c4;padding-left:19px;margin:0 0 24px}
@@ -66,11 +66,11 @@
     .mock{background:#eee8dc;color:#171717;border-radius:8px;overflow:hidden;min-height:275px;padding:25px;display:flex;flex-direction:column;justify-content:space-between}
     .mock.dark{background:linear-gradient(140deg,#161616,#342817);color:#f7f0e3}
     .mock .mockbrand{font-weight:900;letter-spacing:2px}.mock h3{font-size:2rem;line-height:1.05;margin:20px 0}
-    .mock .tag{font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:#9b762f}
-    .mock.dark .tag{color:var(--gold)}
+    .mock .tag{font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:#e53935}
+    .mock.dark .tag{color:var(--red)}
     .mock .mockfoot{font-size:.75rem;opacity:.7;border-top:1px solid currentColor;padding-top:12px}
     .note{font-size:.8rem;color:var(--muted);margin-top:14px}
-    .cta{background:linear-gradient(120deg,#1a1711,#0d0d0d);border:1px solid #d6ad5545;border-radius:9px;padding:48px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .cta{background:linear-gradient(120deg,#1a1711,#0d0d0d);border:1px solid #e5393545;border-radius:9px;padding:48px;display:flex;align-items:center;justify-content:space-between;gap:25px}
     .cta h2{max-width:650px}
     footer{padding:32px 0;color:var(--muted);font-size:.85rem;border-top:1px solid #ffffff12}
     footer .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
@@ -93,7 +93,7 @@
       <p class="lead">Modern, professional websites for barbershops and local businesses. Give your customers a better way to discover you, explore your services, and get in touch.</p>
       <div class="actions"><a class="btn" href="#contact">BUILD MY WEBSITE</a><a class="btn outline" href="#work">SEE THE STYLE</a></div>
     </div>
-    <div class="visual" aria-label="Fade Wave gold wave-inspired brand graphic"><div class="wave">FW</div><small>DESIGNED TO MAKE AN IMPACT</small></div>
+    <div class="visual" aria-label="Fade Wave red wave-inspired brand graphic"><div class="wave">FW</div><small>DESIGNED TO MAKE AN IMPACT</small></div>
   </div>
 
   <section id="services">
@@ -123,7 +123,7 @@
     <div class="wrap">
       <div class="section-head"><div class="eyebrow">A sample direction</div><h2>Picture your shop online.</h2><p class="muted">These are concept previews showing the kind of look Fade Wave can create. They are not client projects.</p></div>
       <div class="showcase">
-        <div class="mock dark"><div class="mockbrand">THE CORNER <span style="color:#d6ad55">BARBER</span></div><div><div class="tag">Brooklyn • Barber Studio</div><h3>YOUR STYLE.<br>YOUR STANDARD.</h3><strong style="color:#d6ad55">BOOK YOUR NEXT CUT →</strong></div><div class="mockfoot">SAMPLE WEBSITE CONCEPT</div><p style="margin:12px 0 0"><a class="btn" href="corner-barber-demo.html">VIEW LIVE DEMO ↗</a></p></div>
+        <div class="mock dark"><div class="mockbrand">THE CORNER <span style="color:#e53935">BARBER</span></div><div><div class="tag">Brooklyn • Barber Studio</div><h3>YOUR STYLE.<br>YOUR STANDARD.</h3><strong style="color:#e53935">BOOK YOUR NEXT CUT →</strong></div><div class="mockfoot">SAMPLE WEBSITE CONCEPT</div><p style="margin:12px 0 0"><a class="btn" href="corner-barber-demo.html">VIEW LIVE DEMO ↗</a></p></div>
         <div class="mock"><div class="mockbrand">GOLD LINE BARBERS</div><div><div class="tag">Classic cuts. Modern feel.</div><h3>LOOK GOOD.<br>FEEL READY.</h3><strong>EXPLORE SERVICES →</strong></div><div class="mockfoot">SAMPLE WEBSITE CONCEPT</div></div>
       </div>
       <p class="note">Sample shop names and designs are fictional examples for demonstration only.</p>
