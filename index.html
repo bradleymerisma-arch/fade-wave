@@ -37,6 +37,7 @@
     .card{background:var(--panel);padding:27px;border:1px solid #ffffff13;border-radius:7px}
     .number{color:var(--gold);font-weight:900;letter-spacing:2px}
     .card h3{margin:12px 0 8px;font-size:1.2rem}.card p{color:var(--muted);margin:0}
+    .shop-photo{width:100%;height:185px;object-fit:cover;display:block;border-radius:5px;margin:0 0 18px;border:1px solid #d6ad5540}.photo-placeholder{height:185px;border-radius:5px;margin:0 0 18px;border:1px solid #d6ad5540;background:linear-gradient(135deg,#241c10,#090909 65%);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:.75rem;font-weight:800;letter-spacing:2px;text-align:center;padding:20px}
     .showcase{display:grid;grid-template-columns:1fr 1fr;gap:22px}
     .mock{background:#eee8dc;color:#171717;border-radius:8px;overflow:hidden;min-height:275px;padding:25px;display:flex;flex-direction:column;justify-content:space-between}
     .mock.dark{background:linear-gradient(140deg,#161616,#342817);color:#f7f0e3}
@@ -98,13 +99,12 @@
     <div class="wrap">
       <div class="section-head"><div class="eyebrow">Around the neighborhood</div><h2>Find your next barbershop.</h2><p class="muted">Explore local barbers and grooming spots around Sheepshead Bay. Contact each shop directly to confirm services, hours, and appointments.</p></div>
       <div class="cards">
-        <article class="card"><div class="number">SHEEPSHEAD BAY</div><h3>Adams Barbershop</h3><p>1660 Sheepshead Bay Road, Brooklyn, NY 11235</p><p style="margin-top:12px"><a class="btn outline" href="tel:9299308605">CALL 929-930-8605</a></p><p style="margin-top:10px"><a href="https://adamsbrooklyn.com/contact/" target="_blank" rel="noopener">Website & details ↗</a></p></article>
-        <article class="card"><div class="number">SHEEPSHEAD BAY</div><h3>Barber Shop DA</h3><p>1609 Voorhies Avenue, Brooklyn, NY 11235</p><p style="margin-top:12px" class="muted">Contact the shop to confirm current details.</p></article>
-        <article class="card"><div class="number">SHEEPSHEAD BAY</div><h3>Barber1mm by Mehdi</h3><p>1415 Sheepshead Bay Road, Brooklyn, NY 11235</p><p style="margin-top:12px"><a class="btn outline" href="tel:9295099617">CALL 929-509-9617</a></p></article>
-        <article class="card"><div class="number">SHEEPSHEAD BAY</div><h3>Sergio's Bay Cuts</h3><p>1717 Sheepshead Bay Road, Brooklyn, NY 11235</p><p style="margin-top:12px"><a class="btn outline" href="tel:7189754404">CALL 718-975-4404</a></p></article>
-        <article class="card"><div class="number">SHEEPSHEAD BAY AREA</div><h3>BIGG MIKE'S BARBERSHOP</h3><p>3810A Nostrand Avenue, Brooklyn, NY 11235</p><p style="margin-top:12px"><a class="btn outline" href="tel:7184144483">CALL 718-414-4483</a></p></article>
+        <article class="card"><img class="shop-photo" src="https://images.openai.com/static-rsc-1/K3Ksam2E3YfkBn3XomqDFlpbATvdf0TqyQXfZuEMq3A_ae012vdDNNNKo4RkmGHi8-X7wZxQV7TS6ZMetsoKnhZP1j6oy3EclqVPkQkoPZzy68GAmqAfuaN7CB5ohnQqCC6S1ZY51jiR7LdmiO4R1vpYUQp3JlRe6WSQ4NwyXJc" alt="Photo from Adams Barbershop listing"><div class="number">SHEEPSHEAD BAY</div><h3>Adams Barbershop</h3><p>1660 Sheepshead Bay Road, Brooklyn, NY 11235</p><p style="margin-top:12px"><a class="btn outline" href="tel:9299308605">CALL 929-930-8605</a></p><p style="margin-top:10px"><a href="https://adamsbrooklyn.com/" target="_blank" rel="noopener">Website & details ↗</a></p></article>
+        <article class="card"><img class="shop-photo" src="https://images.openai.com/static-rsc-1/mkNnKavqoHUfPvKfX8tNFkGgGGKrgc-cud5PimorY4_xaMl63952d98f32SUnQ1drgNvWsa3c7w1YZxvA7u-D3KaZJlwJftIOpak99uMVkpTJWrAPq2chvUGOoe8R9_puSZTp2u5yfTvK7ogRmqVm5YwrLZnTXF7c0u4N_JaJso" alt="Photo from Barber Shop DA listing"><div class="number">SHEEPSHEAD BAY</div><h3>Barber Shop DA</h3><p>1609 Voorhies Avenue, Brooklyn, NY 11235</p><p style="margin-top:12px"><a class="btn outline" href="tel:9174321414">CALL 917-432-1414</a></p></article>
+        <article class="card"><img class="shop-photo" src="https://images.openai.com/static-rsc-1/AlquDnGmQRdzw4nXeeHfQIg6666mE5v2utrdKgUkIeh7aoTtcr--sMTF33u6gZDfql8y30IsIr8BV1IcgZdNuCdImlFv9ejI6buWhTX2yJrZRgEeN9tAiZqzmjoNFSsidAi1PkBVs1HPzIEOGYBm6YBlpEu68GsMVgFB09lPNdE" alt="Photo from Barber1mm by Mehdi listing"><div class="number">SHEEPSHEAD BAY</div><h3>Barber1mm by Mehdi</h3><p>1415 Sheepshead Bay Road, Brooklyn, NY 11235</p><p style="margin-top:12px"><a class="btn outline" href="tel:9295099617">CALL 929-509-9617</a></p></article>
+        <article class="card"><div class="photo-placeholder">SHOP PHOTO<br>COMING SOON</div><div class="number">SHEEPSHEAD BAY</div><h3>Sergio's Bay Cuts</h3><p>1717 Sheepshead Bay Road, Brooklyn, NY 11235</p><p style="margin-top:12px"><a class="btn outline" href="tel:7189754404">CALL 718-975-4404</a></p></article>
       </div>
-      <p class="note">Fade Wave is not affiliated with these businesses. Listings are for local discovery; details can change, so please verify directly with each shop.</p>
+      <p class="note">Photos are from public business listings and are used as listing previews, not as endorsements. Fade Wave is not affiliated with these businesses. Shop owners can contact us to provide or approve their preferred photos.</p>
     </div>
   </section>
 
